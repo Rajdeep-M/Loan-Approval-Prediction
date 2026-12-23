@@ -3,4 +3,4 @@ pandas
 matplotlib
 seaborn
 streamlit
-scikit-learn
+scikit-learn==1.9.1
